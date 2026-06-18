@@ -1,0 +1,135 @@
+.chocolate{
+    background-color: rgb(69, 6, 145);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+}
+
+
+nav{
+    padding-right: 5px;
+}
+
+.parent_div{
+    background-color: mediumorchid;
+    padding: 50px;
+}
+
+h1{
+    text-align: center;
+    color: white;
+}
+
+.child1{
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+}
+
+button{
+    border: 2px solid mediumvioletred;
+    background: none;
+    padding: 7px;
+    border-radius: 5px;
+}
+.botten2{
+    border: 2px solid mediumseagreen;
+}
+
+.second_div{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+ul{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    list-style: none;
+}
+
+
+
+.sam_div{
+    background-color: mediumorchid;
+    padding: 50px;
+}
+
+h1{
+    text-align: center;
+    color: white;
+}
+
+.child{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.btn1{
+    border: mediumturquoise 2px solid;
+    border-radius: 5px;
+    padding: 5px;
+    background: none;
+    color: white;
+
+
+}
+
+.container1{
+    text-align: center;
+    padding: 50px;
+}
+
+h2{
+    color: mediumorchid;
+    text-align: center;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    
+    
+}
+
+
+li{
+     border: 1px solid mediumturquoise;
+     padding: 5px;
+     border-radius: 5px;
+}
+
+
+.big_div{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.bag{
+    background-color: mediumorchid;
+    color: white;
+    width: 200px;
+    border-radius: 5px;
+    text-align: center;
+    cursor: grab;
+}
+
+
+@media screen and (max-width:600px) {
+    h1{
+        color: deepskyblue;
+    }
+}
